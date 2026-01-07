@@ -1,0 +1,22 @@
+meta {
+  name: find all feedbacks by burger id
+  type: http
+  seq: 2
+}
+
+get {
+  url: http://localhost:3000/api/burgers/feedbacks?burgerId=1&size=3&from=0
+  body: none
+  auth: inherit
+}
+
+params:query {
+  burgerId: 1
+  size: 3
+  from: 0
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

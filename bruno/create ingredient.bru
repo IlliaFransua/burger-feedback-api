@@ -1,0 +1,23 @@
+meta {
+  name: create ingredient
+  type: http
+  seq: 2
+}
+
+post {
+  url: http://localhost:3000/api/burgers/feedbacks
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "burgerId": 1,
+    "comment": "That's an amazing burger!"
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

@@ -1,0 +1,22 @@
+meta {
+  name: get feedback counts by burger ids
+  type: http
+  seq: 3
+}
+
+post {
+  url: http://localhost:3000/api/burgers/feedbacks/_counts
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "burgerIds": [4,5,6,1,2,3]
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}
