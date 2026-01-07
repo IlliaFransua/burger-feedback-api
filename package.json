@@ -28,7 +28,7 @@
     "build": "tsc",
     "start": "node dist/main.js",
     "test": "node --experimental-vm-modules node_modules/.bin/jest",
-    "coverage": "jest --coverage"
+    "coverage": "node --experimental-vm-modules node_modules/.bin/jest --coverage"
   },
   "repository": {
     "type": "git",
