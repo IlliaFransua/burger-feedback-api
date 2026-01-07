@@ -1,6 +1,6 @@
 import mongoose from "mongoose";
 import request from "supertest";
-import { app } from "../../main.ts";
+import { app } from "../../app.ts";
 import { config } from "dotenv";
 
 config({ path: ".env.test" });
